@@ -1,1 +1,1 @@
-.\Structure\cap_email_to_open_house.exe --emails emails --template .\Structure\CAP20House20sample.xlsx --output "CAP Open House imported.xlsx" --include-details-in-notes
+.\Cadet_Intake.exe "SWR-TX-295 Thunderbolt Composite Squadron - New Prospect Intake.xlsx"
